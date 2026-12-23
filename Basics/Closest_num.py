@@ -13,7 +13,7 @@ class Solution:
             return lower if abs(lower) > abs(upper) else upper
 
 obj = Solution()
-n = -17
-m = 5
+n = -25
+m = -6
 print(obj.closestNumber(n,m))
                 
